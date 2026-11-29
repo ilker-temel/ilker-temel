@@ -1,28 +1,28 @@
-## Hi there, I'm İlker Temel 
+# Hi there, I'm İlker Temel
 
-###  Mechanical Engineer | Aerospace Design & Simulation
+**Mechanical Engineering Student | Aerospace & Avionics**
 
-I am a Mechanical Engineer based in İstanbul, focusing on **aerospace engineering, structural/aerodynamic design, and numerical simulation**. Here, I share my engineering scripts, simulation models, and CAD/CAE projects.
+I'm a mechanical engineering student from İstanbul, relocating to Germany to continue my studies. I'm building a foundation in aerospace engineering, with a focus on avionics, flight dynamics, and sensor fusion. This is where I document what I learn and build.
 
----
+## Tools I Use and Am Learning
 
-###  Engineering Tools & Technologies
+- **CAD:** SolidWorks (intermediate)
+- **Simulation & Programming:** MATLAB (learning), Python (learning), Simulink (up next)
+- **Hardware:** Arduino, IMU sensors (up next)
 
-* **CAD / 3D Modeling:** CATIA V5, SolidWorks
-* **Simulation & Programming:** MATLAB, Simulink
-* **Focus Areas:** Aircraft Component Design, Aerodynamics, Flight Dynamics & Control, Structural Analysis
+## Current Learning Path
 
----
+1. Numerical simulation in MATLAB and Python (projectile motion, pendulum)
+2. Control basics: PID control in Simulink
+3. Embedded hardware: Arduino and MPU6050 IMU
 
-### Featured Areas & Upcoming Projects
+## Upcoming Repositories
 
-*  **Aerospace CAD Models:** Parametric wing, fuselage, and mechanical assembly designs built in CATIA & SolidWorks.
-*  **MATLAB Simulations:** Flight mechanics calculations, airfoil analysis, and numerical modeling scripts.
-*  **Engineering Automation:** Custom scripts to streamline repetitive engineering calculations and data visualization.
+- MATLAB and Python projectile and pendulum simulations
+- IMU angle estimation (complementary filter and Kalman filter)
+- SolidWorks: NACA airfoil and small RC aircraft model
 
----
+## Connect
 
-### Connect with Me
-
-* **LinkedIn:** [linkedin.com/in/ilker-temel](https://www.linkedin.com/in/ilker-temel-)
-* **Location:** İstanbul, Türkiye
+- LinkedIn: [İlker Temel](www.linkedin.com/in/ilker-temel-)
+- Location: İstanbul, Türkiye 
